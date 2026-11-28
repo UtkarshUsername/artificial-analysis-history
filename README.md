@@ -2,6 +2,8 @@
 
 Code for animating historical Artificial Analysis Intelligence Index charts and exporting them to video.
 
+The private chart archive covers snapshots through 28 November 2026.
+
 ## Video
 
 https://github.com/user-attachments/assets/503a5dda-0d2b-4d68-a615-443f651aea92
