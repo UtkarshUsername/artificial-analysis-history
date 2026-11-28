@@ -2,20 +2,6 @@
 
 Code for animating historical Artificial Analysis Intelligence Index charts and exporting them to video.
 
-The private chart archive covers snapshots through 28 November 2026.
-
-## Video
-
-https://github.com/user-attachments/assets/503a5dda-0d2b-4d68-a615-443f651aea92
-
-[Download the video](artificial-analysis-history-2026-11-17.mp4)
-
-Selected snapshots from 2024 through **17 November 2026**. 1080p, 30 fps, 100.8 seconds. Each snapshot lasts 1.4 seconds, with instant cuts.
-
-Sources: [Artificial Analysis](https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index) and [Internet Archive](https://web.archive.org/web/https://artificialanalysis.ai/).
-
-Earlier versions were called the Quality Index. Scores are not comparable across benchmark versions. Historical coverage is sampled, and older model selections are reconstructed. Asterisks indicate estimated scores.
-
 ## Build
 
 Requires Python 3.10+. Supply your own data; the historical dataset is not included.
@@ -44,4 +30,4 @@ Use `--browser` to select an existing Chrome or Chromium executable. Export chec
 
 ## License
 
-Code and documentation: [MIT](LICENSE). The video and its third-party data and logos are excluded. See [third-party notices](THIRD_PARTY_NOTICES.md).
+Code and documentation: [MIT](LICENSE). Third-party data and logos are excluded. See [third-party notices](THIRD_PARTY_NOTICES.md).
